@@ -1,4 +1,12 @@
+# Puzzle data
+input
+input.txt
+*_input.txt
+puzzle.md
 
-inputs/
+# Local tooling
+.idea/
+.venv/
+__pycache__/
 *.session
 .env
