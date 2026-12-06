@@ -1,3 +1,9 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def solver(grid, pos):
     DIRECTIONS = [(-1, 0), (0, 1), (1, 0), (0, -1)]
     curr_pos = pos
@@ -42,7 +48,7 @@ def looper(grid, pos):
 def main():
     grid = []
 
-    with open("input") as f:
+    with open(INPUT) as f:
         for line in f:
             grid.append(list(line.strip()))
             if "^" in line:

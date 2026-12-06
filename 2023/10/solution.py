@@ -1,4 +1,8 @@
 from collections import deque
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
@@ -12,7 +16,7 @@ def main():
         ".": [],
     }
 
-    with open('day10_input.txt', 'r') as maze:
+    with open(INPUT, 'r') as maze:
         grid = [line.strip() for line in maze.readlines()]
 
     start_row, start_column = 0, 0

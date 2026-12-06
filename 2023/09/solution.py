@@ -1,4 +1,10 @@
-history = open('day9_input.txt', 'r')
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
+history = open(INPUT, 'r')
 values = []
 
 

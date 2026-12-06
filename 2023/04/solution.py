@@ -1,4 +1,10 @@
-scratchcard_pile = open('day4_input.txt', 'r')
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
+scratchcard_pile = open(INPUT, 'r')
 points = 0
 new_pile = []
 cards_total = 0

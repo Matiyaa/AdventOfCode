@@ -1,3 +1,9 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def main():
     rules = []
     sequences = []
@@ -6,7 +12,7 @@ def main():
     answer_p1 = 0
     answer_p2 = 0
 
-    with open("input", "r") as file:
+    with open(INPUT, "r") as file:
         lines = file.readlines()
         for line in lines:
             if '|' in line:
@@ -20,7 +26,6 @@ def main():
             if (rule[0] in sequence) and (rule[1] in sequence):
                 if not sequence.index(rule[0]) < sequence.index(rule[1]):
                     correct = False
-
 
 
         if correct:

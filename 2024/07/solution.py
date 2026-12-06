@@ -1,10 +1,14 @@
 from itertools import product
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main() -> None:
     OPERATIONS = ["+", "*"]
     PART2_OPERATION = ["||"] + OPERATIONS
-    with open('input') as f:
+    with open(INPUT) as f:
         lines = f.readlines()
 
     result_p1 = 0

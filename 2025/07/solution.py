@@ -1,3 +1,9 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def count_splits(grid):
     R, C = len(grid), len(grid[0])
 
@@ -62,7 +68,7 @@ def count_timelines(grid):
 
 
 def main():
-    input = open("input", "r").read().splitlines()
+    input = open(INPUT, "r").read().splitlines()
     print(f"Part 1 answer: {count_splits(input)}")
     print(f"Part 2 answer: {count_timelines(input)}")
 

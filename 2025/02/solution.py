@@ -1,8 +1,12 @@
 from typing import Set, List
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
-    input = open("input", "r").read().split(',')
+    input = open(INPUT, "r").read().split(',')
     ranges = [tuple(r.strip().split('-')) for r in input]
     all_invalids = set()
     actually_all_invalids = set()

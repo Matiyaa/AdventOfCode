@@ -1,5 +1,9 @@
 import sys
 from operator import itemgetter
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def map_seed(seed, mapped):
@@ -34,7 +38,7 @@ def map_seed_range(seed_range, map_ranges):
     return seed_ranges
 
 
-almanac = 'day5_input.txt'
+almanac = INPUT
 
 with open(almanac) as almanac:
     seeds = list(map(int, almanac.readline().split()[1:]))

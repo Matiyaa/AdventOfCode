@@ -1,5 +1,11 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def main():
-    with open("input") as f:
+    with open(INPUT) as f:
         data = f.readlines()
 
     def is_safe(report: list[int]) -> bool:

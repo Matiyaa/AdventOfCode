@@ -1,8 +1,12 @@
 from functools import reduce
 import operator
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
-race_log = open('day6_input.txt', 'r')
+race_log = open(INPUT, 'r')
 times = list(map(int, race_log.readline().split()[1:]))
 distances = list(map(int, race_log.readline().split()[1:]))
 race_time = int(''.join(map(str, times)))

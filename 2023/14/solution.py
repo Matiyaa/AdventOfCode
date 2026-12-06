@@ -1,5 +1,11 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def main():
-    grid = tuple(open("input", "r").read().splitlines())
+    grid = tuple(open(INPUT, "r").read().splitlines())
 
     def cycle(grid):
         for _ in range(4):

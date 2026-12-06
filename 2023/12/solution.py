@@ -1,3 +1,9 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def main():
     cache = {}
 
@@ -25,7 +31,7 @@ def main():
         cache[key] = result
         return result
 
-    with open('day12_input.txt', 'r') as f:
+    with open(INPUT, 'r') as f:
         lines = f.readlines()
 
     possibilities_part1 = 0

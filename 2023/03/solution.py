@@ -1,7 +1,11 @@
 import re
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
-engine_schematic = open('day3_input.txt', 'r')
+engine_schematic = open(INPUT, 'r')
 symbol_indexes = []
 gear_indexes = []
 numbers_indexes_part1 = []
@@ -14,7 +18,7 @@ for line in engine_schematic:
     symbol_indexes.append([match.start() for match in re.finditer(r'[^.\w\n]', line)])
     gear_indexes.append([match.start() for match in re.finditer(r'\*', line)])
 
-engine_schematic = open('day3_input.txt', 'r')  # refreshing iterator
+engine_schematic = open(INPUT, 'r')  # refreshing iterator
 
 for line in engine_schematic:
     is_part = False

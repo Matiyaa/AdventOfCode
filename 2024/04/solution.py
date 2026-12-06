@@ -1,3 +1,9 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def find_word_in_matrix(matrix, word):
     word_len = len(word)
     count = 0
@@ -48,7 +54,7 @@ def find_x_mas_in_matrix(matrix):
 
 
 def main():
-    with open('input', 'r') as file:
+    with open(INPUT, 'r') as file:
         data = file.read().splitlines()
         data = [list(line) for line in data]
 

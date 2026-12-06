@@ -1,6 +1,11 @@
 import re
+from pathlib import Path
 
-calibration_document = open('day1_input.txt', 'r')
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
+calibration_document = open(INPUT, 'r')
 calibration_sum_part1 = 0
 calibration_sum_part2 = 0
 for line in calibration_document:

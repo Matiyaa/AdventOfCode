@@ -1,4 +1,8 @@
 import re
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
@@ -13,7 +17,7 @@ def main():
         return a * b
 
 
-    with open("input") as file:
+    with open(INPUT) as file:
         lines = file.readlines()
         for line in lines:
             matches = re.findall(pattern, line)

@@ -1,9 +1,13 @@
 import itertools
 import math
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
-    input = open("input", "r").read().splitlines()
+    input = open(INPUT, "r").read().splitlines()
     points = [tuple(map(int, line.split(','))) for line in input]
     n = len(input)
     k = 1000

@@ -1,5 +1,9 @@
 import ast
 import math
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def travel(start_node, answer_nodes, sequence, instructions):
@@ -16,7 +20,7 @@ def travel(start_node, answer_nodes, sequence, instructions):
     return steps
 
 
-network = open('day8_input.txt', 'r')
+network = open(INPUT, 'r')
 sequence = network.readline().strip().replace('L', '0').replace('R', '1')
 network.readline()
 indexes = []

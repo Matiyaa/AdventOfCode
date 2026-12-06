@@ -1,10 +1,14 @@
 from collections import Counter
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
     winnings_part1 = 0
     winnings_part2 = 0
-    hands_log = open('day7_input.txt', 'r').read().strip()
+    hands_log = open(INPUT, 'r').read().strip()
     hands_log = hands_log.split('\n')
     hands = []
 

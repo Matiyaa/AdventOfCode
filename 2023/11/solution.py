@@ -1,5 +1,11 @@
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
+
+
 def main():
-    image = open('day11_input.txt').read().strip()
+    image = open(INPUT).read().strip()
     image = image.split('\n')
     galaxies = [[c for c in line] for line in image]
     rows = len(galaxies)

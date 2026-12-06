@@ -1,8 +1,12 @@
 import bisect
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
-    ranges, ids = (part.splitlines() for part in open("input", "r").read().strip().split("\n\n"))
+    ranges, ids = (part.splitlines() for part in open(INPUT, "r").read().strip().split("\n\n"))
 
     ranges = [tuple(map(int, r.split('-'))) for r in ranges]
     ids = [int(id) for id in ids]

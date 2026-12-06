@@ -1,5 +1,9 @@
 from collections import defaultdict
 from math import gcd
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main() -> None:
@@ -8,7 +12,7 @@ def main() -> None:
     unique_antinode_p1 = set()
     unique_antinode_p2 = set()
 
-    with open('input') as f:
+    with open(INPUT) as f:
         for line in f:
             grid.append(list(line.strip()))
 

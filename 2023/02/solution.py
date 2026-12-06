@@ -1,7 +1,11 @@
 import re
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
-game_log = open('day2_input.txt', 'r')
+game_log = open(INPUT, 'r')
 
 game_id_sum = 0
 set_power_sum = 0

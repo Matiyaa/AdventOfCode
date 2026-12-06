@@ -1,9 +1,13 @@
 import numpy as np
 from scipy.signal import convolve2d
+from pathlib import Path
+
+# Input sits next to this file, so the script works from any working directory
+INPUT = Path(__file__).with_name("input.txt")
 
 
 def main():
-    input = open("input", "r").read().splitlines()
+    input = open(INPUT, "r").read().splitlines()
     arr = np.array([[1 if c == '@' else 0 for c in row] for row in input])
 
     kernel = np.array([
